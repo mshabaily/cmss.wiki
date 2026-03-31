@@ -24,4 +24,4 @@ Once all software is installed, you will need to follow the onboarding instructi
 
 3. Creating your first admin account
 
-Once these steps are finished, you will be able to use CMSS. Guidance on the use of the software can be found here:
+Once these steps are finished, you will be able to use CMSS. Guidance on the use of the software can be found here: https://github.com/mshabaily/cmss/wiki/User-Guide
