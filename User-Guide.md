@@ -19,6 +19,46 @@ The email address of users is used to log into the site
 
 In an instance where a user loses their password, it can be recovered while logging in via a reset link sent via email. These links can also be sent manually by developers who can prompt other users to reset their passwords.
 
+## Templates
+
+This section covers content available only to developers.
+
+#### Fields
+
+Templates can be created and edited via the 'templates' page. Once a new template is created, 'fields' can be added to the template of several types.
+
+Each field will require:
+
+* A title: the name of the field displayed to the user
+* A key: the identifying word/phrase associated with the field (this is used to access it via the API)
+* A type: the type of media the field will accept, for information about each type, please see the following section of page editing.
+
+When created, the fields can be accessed from within template files, for more information on this see the API documentation here: 
+
+#### Template Files
+
+Once the fields are set, you can choose how to present the content by creating a PHP file in the 'templates' folder of the root directory. To do this, you will need to create a file of the same name as the template (in all lowercase). 
+
+## Pages
+
+#### Inputs
+
+* Text: a basic text input.
+* Textbox: a 'wysiwyg' style rich text editor.
+* Image: an image select option, where users pick images from the media library.
+* Loop: 
+
+## Media
+
+#### Uploads
+
+Media can be viewed and uploaded via the 'media' page. Uploaded media is required to be of one of these filetypes:
+
+* Fill this in
+
+#### Media Usage
+
+Media can be used to populate 'image' fields on webpages when being edited. This is done by opening the media menu via the 'select media' option, where the image can be selected.
 
 
 
