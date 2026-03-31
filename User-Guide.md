@@ -70,5 +70,15 @@ Media can be viewed and uploaded via the 'media' page. Uploaded media is require
 
 Media can be used to populate 'image' fields on webpages when being edited. This is done by opening the media menu via the 'select media' option, where the image can be selected.
 
+#### Media Access (for developers)
 
+All media uploaded to the CMS is stored in the `/public/uploads` folder, alongside a smaller 'thumbnail' version found in `/public/uploads/thumbs`
 
+## Settings
+
+The CMS also includes a 'settings' page, where two general settings about the site can be controlled:
+
+* The title
+* The logo
+
+Both of these things are displayed on search engines, as well as in open tabs in the browser.
