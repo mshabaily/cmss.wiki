@@ -1,5 +1,3 @@
-# CMSS Setup Instructions
-
 This page will cover how to first install and setup CMSS on your website.
 
 ## Part One: Installation
