@@ -25,7 +25,7 @@ This section covers content available only to developers.
 
 #### Fields
 
-Templates can be created and edited via the 'templates' page. Once a new template is created, 'fields' can be added to the template of several types.
+Templates can be created and edited via the 'templates' page. Once a new template is created, 'fields' can be added to the template of several types. For a list of available field types, please see the next section in _pages_
 
 Each field will require:
 
@@ -33,20 +33,30 @@ Each field will require:
 * A key: the identifying word/phrase associated with the field (this is used to access it via the API)
 * A type: the type of media the field will accept, for information about each type, please see the following section of page editing.
 
-When created, the fields can be accessed from within template files, for more information on this see the API documentation here: 
-
 #### Template Files
 
 Once the fields are set, you can choose how to present the content by creating a PHP file in the 'templates' folder of the root directory. To do this, you will need to create a file of the same name as the template (in all lowercase). 
 
+From within template files, the content added to fields can be retrieved through the `cmss_field` command in the API, more information here:
+
 ## Pages
 
-#### Inputs
+Pages can be created via the 'pages' section of the CMS, which each page having:
+
+* A title
+* A url
+* A template
+
+#### Page Templates
+
+Pages are assigned a template that is created and setup by developers. The template that a page uses determines which fields you will have access to edit the content of the webpage.
+
+#### Content Types
 
 * Text: a basic text input.
 * Textbox: a 'wysiwyg' style rich text editor.
 * Image: an image select option, where users pick images from the media library.
-* Loop: 
+* Loop: a field containing a flexible amount of sub-fields that can be added or removed.
 
 ## Media
 
