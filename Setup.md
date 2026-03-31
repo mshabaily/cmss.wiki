@@ -1,6 +1,6 @@
 This page will cover how to first install and setup CMSS on your website.
 
-## Part One: Installation
+## Installation
 
 1. To install CMSS, first open the command line in the root directory of the environment you are hosting your website in.
 
@@ -14,7 +14,7 @@ This page will cover how to first install and setup CMSS on your website.
 
 6. After all modules are installed, you will need to verify that you have a database setup that can be used. If not, you will need to create a new database, and a database user with full access. 
 
-## Part Two: Onboarding
+## Onboarding
 
 Once all software is installed, you will need to follow the onboarding instructions available from your site. If you cannot see this straight away, make sure you have cleared your cache and try manually visiting `https://yoursite.com/setup`. The instructions will take you through the following steps:
 
