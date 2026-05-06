@@ -10,7 +10,7 @@ This page will cover how to first install and setup CMSS on your website.
 
 4. Next, you can verify that composer has been installed correctly by running `composer --version`
 
-5. Once this has been done, you can run `composer install` to install the external modules
+5. Once this has been done, you can run `composer update` to install the external modules
 
 6. After all modules are installed, you will need to verify that you have a database setup that can be used. If not, you will need to create a new database, and a database user with full access. 
 
